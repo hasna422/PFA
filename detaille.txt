@@ -1,0 +1,20 @@
+Un tenseur, c’est comme un tableau de nombres à plusieurs dimensions, qui peut être :
+
+un seul nombre (scalaire) → ordre 0
+
+une liste (vecteur) → ordre 1
+
+un tableau à 2 dimensions (matrice) → ordre 2
+
+un tableau à 3, 4, … dimensions → ordres supérieurs
+
+La différence avec un simple tableau, c’est qu’un tenseur
+représente quelque chose de géométrique qui garde son 
+sens même si on change de repère — les nombres à l’intérieur changent selon la base,
+mais l’objet reste le même.
+
+
+Albumentations expects image-like data, such as images, to be provided as NumPy arrays with the shape (H, W, C), where:
+H represents the Height of the image.
+W represents the Width of the image.
+C represents the number of Channels in the image (e.g., 3 for RGB images, 1 for grayscale images).

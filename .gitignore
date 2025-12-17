@@ -1,0 +1,59 @@
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+env/
+
+# ========================
+# Jupyter / Colab
+# ========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*.log
+
+# ========================
+# Data files
+# ========================
+data/raw/
+data/processed/
+*.csv
+*.zip
+*.tar
+*.tar.gz
+
+# ========================
+# Models & checkpoints
+# ========================
+*.pt
+*.pth
+*.ckpt
+models/checkpoints/
+
+# ========================
+# VS Code
+# ========================
+.vscode/
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Streamlit
+# ========================
+.streamlit/secrets.toml
+
+# ========================
+# Others
+# ========================
+outputs/
+results/
