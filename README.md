@@ -7,13 +7,11 @@ L’objectif principal est de segmenter automatiquement les noyaux cellulaires �
 ---
 
 ## 🎯 Objectifs
-- Implémenter des modèles de segmentation sémantique (U-Net, Nested U-Net, SegNet, DeepLabv3)
+- Implémenter des modèles de segmentation sémantique : **U-Net, Nested U-Net, SegNet, DeepLabv3**
 - Entraîner et évaluer les modèles sur le dataset **MoNuSeg**
 - Évaluer les performances avec le **Dice Score**
 - Extraire des caractéristiques discriminantes à partir des feature maps
 - Déployer une **application web avec Streamlit** pour tester la segmentation
-
----
 
 ---
 
@@ -37,19 +35,12 @@ L’objectif principal est de segmenter automatiquement les noyaux cellulaires �
 ---
 
 ## 📊 Métriques d’évaluation
-- Dice Coefficient
+- **Dice Coefficient**
 - Visualisation des masques prédits vs ground truth
 
 ---
 
 ## 🚀 Lancement de l’application Streamlit
 ```bash
+# Lancer l'application
 streamlit run streamlit_app/app.py
-
-
-éalisé par
-
-Hasna Bouali
-Master Data Science
-Projet de Fin d’Études – 2025
-
